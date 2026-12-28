@@ -57,7 +57,7 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^4.6.2",
     "postcss": "^8.5.30",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.3",
     "tailwindcss": "^4.3.5"
   }
 }
