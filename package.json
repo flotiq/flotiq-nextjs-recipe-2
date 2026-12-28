@@ -17,11 +17,11 @@
     "@fontsource/poppins": "^5.3.0",
     "@fontsource/sora": "^5.3.0",
     "@headlessui/react": "^2.2.10",
-    "@heroicons/react": "1.0.6",
+    "@heroicons/react": "2.2.0",
     "@zeit/next-source-maps": "^0.0.3",
     "babel-plugin-inline-react-svg": "^2.0.2",
-    "config": "^3.3.12",
-    "dotenv": "^16.6.1",
+    "config": "^5.0.1",
+    "dotenv": "^18.0.10",
     "flotiq-components-react": "^2.0.2",
     "highlight.js": "^11.12.0",
     "next": "16.4.2",
@@ -42,10 +42,10 @@
     "@babel/plugin-transform-react-jsx": "^7.29.7",
     "@babel/preset-react": "^7.29.7",
     "@hot-loader/react-dom": "17.0.2",
+    "@tailwindcss/postcss": "^4.3.5",
     "@typescript-eslint/parser": "^8.71.2",
-    "autoprefixer": "^10.6.1",
     "babel-eslint": "^10.1.0",
-    "cross-env": "^7.0.3",
+    "cross-env": "^10.1.0",
     "eslint": "9.39.5",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-config-next": "16.4.2",
@@ -58,6 +58,6 @@
     "eslint-plugin-react-hooks": "^4.6.2",
     "postcss": "^8.5.30",
     "prettier": "^3.9.10",
-    "tailwindcss": "^3.4.19"
+    "tailwindcss": "^4.3.5"
   }
 }

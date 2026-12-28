@@ -34,7 +34,7 @@ const PageContent = ({ recipes, pageContext }) => (
             textAlignment="center"
             variant="transparent"
             additionalClasses={[
-                'max-w-3xl mx-auto mt-10 !text-3xl md:!text-4xl !font-light !px-4',
+                'max-w-3xl mx-auto mt-10 text-3xl! md:text-4xl! font-light! px-4!',
             ]}
         />
         {/* Uncomment this to add categories to your recipes */}

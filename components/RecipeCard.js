@@ -10,7 +10,7 @@ const CustomRecipeCard = ({
 }) => (
     <Card
         bordered={false}
-        additionalClasses={['mb-4 cursor-pointer basis-full md:basis-1/2 lg:basis-1/3 px-2 !bg-transparent']}
+        additionalClasses={['mb-4 cursor-pointer basis-full md:basis-1/2 lg:basis-1/3 px-2 bg-transparent!']}
     >
         <Link href={`/recipe/${encodeURIComponent(slug)}`}>
             <Image

@@ -49,7 +49,7 @@ const RecipeTemplate = ({ recipe, pageContext }) => {
                     </div>
                     <Header
                         additionalClasses={[
-                            'text-xl md:text-5xl text-secondary !font-normal',
+                            'text-xl md:text-5xl text-secondary font-normal!',
                         ]}
                     >
                         {recipe.name}
