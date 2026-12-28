@@ -18,7 +18,7 @@ const CategoriesChoiceBar = ({ additionalClass, categoryTabs }) => {
                     id="tabs"
                     name="tabs"
                     className="block w-full pl-3 pr-10 py-2 text-base border-gray-300
-                    focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm rounded-md"
+                    focus:outline-hidden focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm rounded-md"
                     defaultValue={categoryTabs.find((tab) => tab.current).name}
                 >
                     {categoryTabs.map((tab) => (
@@ -35,7 +35,7 @@ const CategoriesChoiceBar = ({ additionalClass, categoryTabs }) => {
                                 href={tab.href}
                                 className={classNames(
                                     tab.current
-                                        ? 'border-primary !font-semibold'
+                                        ? 'border-primary font-semibold!'
                                         : 'border-transparent text-primary hover:text-gray-700 hover:border-gray-300',
                                     'whitespace-nowrap py-4 border-b-4 font-light text-lg',
                                 )}

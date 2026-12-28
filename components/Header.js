@@ -16,7 +16,7 @@ const PageHeader = () => (
                 <div className="max-w-7xl mx-auto py-4">
                     <div className="flex justify-between h-auto flex-wrap md:flex-nowrap">
                         <div className="order-2 md:order-1 flex grow md:grow-0" style={{ minWidth: '100px' }}>
-                            <div className="flex-shrink-0 flex grow md:grow-0 items-center justify-center">
+                            <div className="shrink-0 flex grow md:grow-0 items-center justify-center">
                                 <Link href="/">
                                     <div className="block w-[83px] md:w-[124px] w-auto h-8 md:h-12 relative">
                                         <Image
@@ -31,7 +31,7 @@ const PageHeader = () => (
                             <div className="-ml-2 mr-2 flex items-center md:hidden">
                                 <Disclosure.Button
                                     className="inline-flex items-center justify-center p-2 rounded-md text-gray-400
-                                        hover:text-gray-500 hover:bg-gray-100 focus:outline-none
+                                        hover:text-gray-500 hover:bg-gray-100 focus:outline-hidden
                                         focus:ring-2 focus:ring-inset focus:ring-indigo-500"
                                 >
                                     <span className="sr-only">Open main menu</span>
@@ -44,12 +44,12 @@ const PageHeader = () => (
                             </div>
                         </div>
                         <div className="order-3 md:order-2 hidden md:flex items-center justify-center w-full">
-                            <Header additionalClasses={['!text-3xl font-semibold']}>
+                            <Header additionalClasses={['text-3xl! font-semibold']}>
                                 {headerText}
                             </Header>
                         </div>
                         <div className="order-1 md:order-3 flex items-center ">
-                            <div className="flex-shrink-0">
+                            <div className="shrink-0">
                                 <a
                                     href="mailto:hello@domain.com"
                                     className="relative inline-flex items-center px-4 py-2
